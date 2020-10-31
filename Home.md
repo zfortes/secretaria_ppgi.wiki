@@ -6,8 +6,8 @@ Breno Gomes - 160003318 - Github: brenfeliped \
 José Fortes - 160128331 - Github: zfortes
 
 ## Perguntas a serem respondidas a cada sprint 1:
-- José Fortes Neto desempenhou o papel de Scrum master.
-- Andrey Emmanuel Matrosov Mazepas desempenhou o papel de Product Owner
+- José Fortes Neto desempenhou o papel de **Scrum master**.
+- Andrey Emmanuel Matrosov Mazepas desempenhou o papel de **Product Owner**
 - Foram inseridos os testes para as funcionalidades de:
   - Cadastrar tópicos. (Andrey Emmanuel) -  **2 pontos**
   - Cadastrar perguntas e resposta. (Andrey Emmanuel) - **2 pontos**
