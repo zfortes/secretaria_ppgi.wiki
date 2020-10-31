@@ -1,4 +1,9 @@
 # Bem vindo à Wiki do projeto Secretaria PPGI!
+## Grupo 3
+Aline Ávila - 160109744 - Github: alineavila
+Andrey Mazépas - 160112362 - Github: andreymazepas
+Breno Gomes - 160003318 - Github: brenfeliped
+José Fortes - 160128331 - Github: zfortes
 
 ## Perguntas a serem respondidas a cada sprint 1:
 - José Fortes Neto desempenhou o papel de Scrum master.
