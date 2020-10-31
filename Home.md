@@ -1,6 +1,6 @@
 # Bem vindo à Wiki do projeto Secretaria PPGI!
 
-## Perguntas a serem respondidas a cada sprint:
+## Perguntas a serem respondidas a cada sprint 1:
 - José Fortes Neto desempenhou o papel de Scrum master.
 - Andrey Emmanuel Matrosov Mazepas desempenhou o papel de Product Owner
 - Foram inseridos os testes para as funcionalidades de:
